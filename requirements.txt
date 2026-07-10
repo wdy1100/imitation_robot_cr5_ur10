@@ -1,0 +1,24 @@
+# 基础依赖
+numpy>=1.24.0
+opencv-python>=4.8.0
+open3d>=0.18.0
+h5py>=3.10.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+pyserial>=3.5
+pyrealsense2>=2.54.0
+
+# urx 依赖（控制 UR10 机器人）
+# python_urx 通过本地安装: pip install -e ./python_urx
+math3d>=2.1.0
+
+# 数据处理
+pillow>=10.0.0
+numba>=0.58.0
+
+# 可选依赖（根据需要安装）
+# robomimic>=0.2.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+# MechEyeAPI>=2.5.0
+# feetech-servo-sdk>=1.0.0

@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Conda
+conda-lock.yml
+.conda/
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+env/
+env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+._*
+
+# Build
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Logs
+*.log
+logs/
+
+# Model checkpoints
+*.pth
+*.pt
+checkpoints/
+log/
+log_range/
+runs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Camera SDK
+/opt/mech-mind/
+
+# MechMind logs
+mech_eye.log
+
+# Blender
+*.blend1
+*.blend2
+.blender/
+
+# TensorBoard
+tensorboard/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# RealSense
+*.bag
+
+# ROS
+*.launch
+*.msg
+*.srv
+*.action
+
+# URDF
+*.urdf
+*.xacro
+
+# Webots
+*.wbt
+
+# Docker
+Dockerfile
+docker-compose.yml
+
+# Large dataset directories
+3d_pointcloud/assets/real_raw_data/
+3d_pointcloud/assets/datasets/
+3d_pointcloud/assets/pointnext_dataset/
+3d_pointcloud/assets/datasets_npy/
+
+# Recorded teleop data
+wdy_test/data/
+wdy_test/record/
+
+# python_urx data files
+python_urx/data/
+
+# Nested git repositories (submodules)
+LeRobot-Anything-U-Arm/.git/
+python_urx/.git/
+python_urx/pyNetFT/.git/
+TCP_IP_Python_V3/.git/
